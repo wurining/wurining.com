@@ -41,6 +41,7 @@ export interface Profile {
 
 const bioParagraphs = [
   'My interests lie in machine learning, computer vision, and neuroscience.',
+  'For my PhD, I work primarily with Dr. Jian K. Liu to model how retinal neurons respond to moving images. I also collaborate with Professor Mi Wang and Dr. Yongxing Wang. During my MSc at the University of Leeds, I studied brain tumour segmentation in MRI scans under the joint supervision of Dr. Amy Lowe and Professor Anthony Cohn.',
   'I also enjoy building LLM agents to make everyday tasks easier.',
 ];
 
