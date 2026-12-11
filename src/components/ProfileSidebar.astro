@@ -7,6 +7,12 @@ import { profile } from "../lib/profile";
 import { externalLinkAttributes } from "../lib/links";
 import ProfileCursorTrail from "./ProfileCursorTrail.astro";
 const home = Astro.url.pathname === "/";
+const bioLinks: Record<string, string> = {
+  "Dr. Jian K. Liu": "https://orcid.org/0000-0002-5391-7213",
+  "Professor Mi Wang": "https://ieeexplore.ieee.org/author/37087527799",
+  "Dr. Yongxing Wang": "https://orcid.org/0000-0002-5673-042X",
+  "Professor Anthony Cohn": "https://eps.leeds.ac.uk/computing/staff/76/professor-anthony-tony-g-cohn-freng-ceng-citp",
+};
 function iconName(label: string) {
   if (/scholar/i.test(label)) return "googlescholar";
   if (/linkedin/i.test(label)) return "linkedin";
@@ -23,7 +29,7 @@ function iconName(label: string) {
   <div class="profile-description">
     <p class="profile-role" data-reveal data-reveal-delay="40">{profile.role}</p>
     <div class="profile-summary" data-reveal data-reveal-delay="70">
-      {profile.bioParagraphs.map((paragraph) => <p class="profile-bio">{paragraph}</p>)}
+      {profile.bioParagraphs.map((paragraph) => <p class="profile-bio">{paragraph.split(/(Dr\. Jian K\. Liu|Professor Mi Wang|Dr\. Yongxing Wang|Professor Anthony Cohn)/g).map((part) => bioLinks[part] ? <a href={bioLinks[part]} {...externalLinkAttributes(bioLinks[part])}>{part}</a> : part)}</p>)}
     </div>
   </div>
   <nav class="profile-links" aria-label="Profile links" data-reveal data-reveal-delay="120">
