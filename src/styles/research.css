@@ -138,7 +138,6 @@ button#theme-toggle:hover { color: var(--accent); background: var(--accent-soft)
 .profile-cursor-trail-ready .profile-cursor-trail-canvas { opacity: 1; }
 .profile-summary { margin-top: 26px; }
 .profile-bio { color: var(--content); font-size: 15px; line-height: 1.55; }
-.profile-bio a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
 .profile-bio + .profile-bio { margin-top: 8px; }
 .profile-links { margin-top: 22px; padding-top: 18px; border-top: 1px solid transparent; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; font-size: 16px; }
 .profile-link-icon, .action-icon { display: inline-flex; flex: 0 0 21px; width: 21px; height: 21px; align-items: center; justify-content: center; }
@@ -241,7 +240,7 @@ a:hover .link-arrow, a:focus-visible .link-arrow { transform: translateX(3px); }
 .about-content ul { padding-left: 22px; }
 .about-content li { margin: 15px 0; }
 .about-introduction { font-size: 17px; line-height: 1.75; }
-.about-introduction > p:first-child { font-size: 20px; line-height: 1.6; }
+.about-content.about-introduction > p:first-child { color: inherit; font-size: inherit; line-height: inherit; }
 .about-section-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 18px 0 22px; font-size: 14px; line-height: 1.6; }
 .about-section-nav a { color: var(--accent); text-decoration: underline; text-decoration-color: transparent; transition: color 240ms ease, text-decoration-color 240ms ease; }
 .about-section-nav a:hover { text-decoration-color: currentColor; }

@@ -1,12 +1,14 @@
 I'm Rining Wu, a PhD researcher working across AI and computational neuroscience at the University of Leeds and the University of Birmingham. My doctoral research studies how neurons respond to changing visual scenes, using deep learning to model information over time.
 
+For my PhD, I work primarily with [Dr. Jian K. Liu](https://orcid.org/0000-0002-5391-7213) to model how retinal neurons respond to moving images. I also collaborate with [Professor Mi Wang](https://ieeexplore.ieee.org/author/37087527799) and [Dr. Yongxing Wang](https://orcid.org/0000-0002-5673-042X). During my MSc at the University of Leeds, I studied brain tumour segmentation in MRI scans under the joint supervision of Dr. Amy Lowe and [Professor Anthony Cohn](https://eps.leeds.ac.uk/computing/staff/76/professor-anthony-tony-g-cohn-freng-ceng-citp).
+
 Alongside research, I have experience building protein-modelling platforms, internal AI applications and web services. My work combines machine learning with software engineering: turning models into tools that scientists and other users can run, and deploying the systems that support them.
 
 ## Experience
 
 ### Readline Intelligence
 
-Research Fellow · Jun 2022–Present · Leeds, UK
+Research Fellow · Jun 2022–Mar 2026 · Leeds, UK
 
 - Built and shipped a protein-modelling platform on Kubernetes, with a React interface and Python services, so wet-lab scientists could run models without developer assistance. Added isolated execution environments and GPU scheduling to support multiple users on shared hardware.
 - Built an ensemble framework for protein modelling using models including AlphaFold2 and ESM2, improved template-search workflows, and introduced distributed training. Built and deployed internal products with automated delivery pipelines.
@@ -18,6 +20,13 @@ Research Fellow · Jun 2022–Present · Leeds, UK
 Co-supervisor (Part-time) · Mar 2023–Present · Leeds, UK
 
 - Co-supervised undergraduate computer science students.
+
+### China Media Group (CCTV)
+
+New Media Production and Operations (Contract) · Dec 2019–Dec 2020 · Beijing, China
+
+- Produced and uploaded 851 videos for the “Heroes out of Youth” (英雄出少年) Yangshipin account, which gained 12,000 followers and 1.306 million views. Contributed 17 articles to the “CCTV Children” WeChat public account, receiving approximately 100,000 views.
+- Built a Selenium-based video upload tool that improved work efficiency by approximately tenfold, and a crawler to collect video information, views and comments for statistical reports.
 
 ### Guangzhou Fukonn Vanguard Co. Ltd
 
@@ -74,6 +83,7 @@ BSc, Computer Science · Sep 2013–Jun 2017 · Tianjin, China
 My co-authored work covers neural response prediction, protein solubility, industrial sensor data and medical navigation.
 
 - **[Aligning Neuronal Coding of Dynamic Visual Scenes with Foundation Vision Models](https://doi.org/10.1007/978-3-031-73223-2_14)** — ECCV 2024. Vi-ST combines features from vision models with temporal processing to predict retinal neuronal responses to natural video. [Research overview](/publications/vist/) · [Code](https://github.com/wurining/Vi-ST)
+- **[BrainBind: Bridging Synchronized EEG and fMRI through Long-Form Naturalistic Video Representations](https://arxiv.org/abs/2611.05581)** — BMVC 2026. BrainBind maps synchronized EEG and fMRI recordings into video representation spaces for neural decoding. [Code](https://github.com/Forainest789/Brainbind)
 - **[Improving neuronal coding of dynamic visual scenes with foundation vision models](https://sites.google.com/view/hcvworkshop2024/accepted-papers)** — Human-inspired Computer Vision Workshop, ECCV 2024. An extended abstract accepted for a poster on modelling neuronal responses to dynamic visual scenes.
 - **[HybridGCN for Protein Solubility Prediction with Adaptive Weighting of Multiple Features](https://doi.org/10.1186/s13321-023-00788-8)** — Journal of Cheminformatics, 2023. Combines learned protein representations with biophysical features for solubility prediction.
 - **[Enhancing Accuracy in Gas–Water Two-Phase Flow Sensor Systems Through Deep-Learning-Based Computational Framework](https://doi.org/10.1109/JSEN.2024.3475292)** — IEEE Sensors Journal, 2024. Examines deep learning for improving predictions from gas–water flow sensor data.
