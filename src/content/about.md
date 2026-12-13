@@ -1,8 +1,8 @@
-I'm Rining Wu, a PhD researcher working across AI and computational neuroscience at the University of Leeds and the University of Birmingham. My doctoral research studies how neurons respond to changing visual scenes, using deep learning to model information over time.
+I'm Rining Wu, a PhD researcher working on deep learning, computer vision and neuro-AI at the University of Leeds and the University of Birmingham. My doctoral research studies how neurons respond to changing visual scenes, using deep learning to model information over time.
 
 For my PhD, I work primarily with [Dr. Jian K. Liu](https://orcid.org/0000-0002-5391-7213) to model how retinal neurons respond to moving images. I also collaborate with [Professor Mi Wang](https://ieeexplore.ieee.org/author/37087527799) and [Dr. Yongxing Wang](https://orcid.org/0000-0002-5673-042X). During my MSc at the University of Leeds, I studied brain tumour segmentation in MRI scans under the joint supervision of Dr. Amy Lowe and [Professor Anthony Cohn](https://eps.leeds.ac.uk/computing/staff/76/professor-anthony-tony-g-cohn-freng-ceng-citp).
 
-Alongside research, I have experience building protein-modelling platforms, internal AI applications and web services. My work combines machine learning with software engineering: turning models into tools that scientists and other users can run, and deploying the systems that support them.
+Alongside research, I have experience building protein-modelling platforms, AI applications and web services. I combine deep learning with software engineering to build tools that scientists and other users can run and to deploy the systems that support them.
 
 ## Experience
 
@@ -90,10 +90,17 @@ My co-authored work covers neural response prediction, protein solubility, indus
 - **[Harnessing Multiple Time-Series Sensor Data: Evaluating the Efficacy of Various Machine Learning Models in Predicting Gas-Water Two-Phase Flow](https://doi.org/10.1615/tfec2024.ml.050649)** — 9th Thermal and Fluids Engineering Conference, 2024. Evaluates machine learning models using multiple sensor time series.
 - **[A robust framework with knowledge-guided planning and fiducial-based registration for bronchoscopy navigation system](https://doi.org/10.1088/1361-6560/add8dc)** — Physics in Medicine and Biology, 2025. Studies knowledge-guided planning and fiducial-based registration for bronchoscopy navigation.
 
-## Recognition
+## Awards & highlights
 
+- **2026 — Outstanding Reviewer.** [CVPR 2026 reviewer list](https://cvpr.thecvf.com/Conferences/2026/ProgramCommittee#outstanding-reviewer)
+- **2025 — Emerging Research Award.** Our team, Spikes Activation, won this award at PRCV for our project *Bidirectional Reconstruction Between Spike Streams and Colour Images via Decoupling and Prior Guidance*. [Competition results](http://2025.prcv.cn/CN/Competitions4/)
 - **2025 — Team first prize.** Our University of Birmingham team received first prize at the Closed Loop Neurotechnology Hackathon, hosted by Imperial College London. [Event announcement](https://www.imperial.ac.uk/dementia-research-institute/events/closed-loop-neurotechnology-hackathon/)
 - **2024 — Workshop poster.** “Improving neuronal coding of dynamic visual scenes with foundation vision models” was accepted as an extended abstract for a poster at the Human-inspired Computer Vision Workshop at ECCV. [Workshop programme](https://sites.google.com/view/hcvworkshop2024/accepted-papers)
+
+## Peer review
+
+- **Conferences:** CVPR, ICLR, AAAI and NeurIPS.
+- **Journal:** PLOS Computational Biology (2025).
 
 ## Tools & languages
 

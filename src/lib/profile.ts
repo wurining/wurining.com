@@ -40,7 +40,7 @@ export interface Profile {
 }
 
 const bioParagraphs = [
-  'My interests lie in machine learning, computer vision, and neuroscience.',
+  'My interests lie in deep learning, computer vision, and neuro-AI.',
   'I also enjoy building LLM agents to make everyday tasks easier.',
 ];
 
@@ -116,6 +116,18 @@ export const profile: Profile = {
     },
   ],
   highlights: [
+    {
+      id: 'cvpr-outstanding-reviewer',
+      year: 2026,
+      text: 'CVPR Outstanding Reviewer.',
+      url: 'https://cvpr.thecvf.com/Conferences/2026/ProgramCommittee#outstanding-reviewer',
+    },
+    {
+      id: 'prcv-emerging-research',
+      year: 2025,
+      text: 'Emerging Research Award — PRCV spike vision challenge, team Spikes Activation.',
+      url: 'http://2025.prcv.cn/CN/Competitions4/',
+    },
     {
       id: 'closed-loop-hackathon',
       year: 2025,
