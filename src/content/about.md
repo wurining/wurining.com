@@ -80,9 +80,10 @@ BSc, Computer Science · Sep 2013–Jun 2017 · Tianjin, China
 
 ## Research
 
-My co-authored work covers neural response prediction, protein solubility, industrial sensor data and medical navigation.
+My co-authored work covers neural response prediction, neural decoding, protein solubility, industrial sensor data and medical navigation.
 
 - **[Aligning Neuronal Coding of Dynamic Visual Scenes with Foundation Vision Models](https://doi.org/10.1007/978-3-031-73223-2_14)** — ECCV 2024. Vi-ST combines features from vision models with temporal processing to predict retinal neuronal responses to natural video. [Research overview](/publications/vist/) · [Code](https://github.com/wurining/Vi-ST)
+- **[Hierarchical Latent Factorization for Non-invasive Sequential Motor Decoding](https://openreview.net/forum?id=whosb2J6SI)** — ICLR 2027. HiLa uses hierarchical supervision to identify finger movements from non-invasive neural recordings across different participants, sequences and positions within a sequence.
 - **[BrainBind: Bridging Synchronized EEG and fMRI through Long-Form Naturalistic Video Representations](https://arxiv.org/abs/2611.05581)** — BMVC 2026. BrainBind maps synchronized EEG and fMRI recordings into video representation spaces for neural decoding. [Code](https://github.com/Forainest789/Brainbind)
 - **[Improving neuronal coding of dynamic visual scenes with foundation vision models](https://sites.google.com/view/hcvworkshop2024/accepted-papers)** — Human-inspired Computer Vision Workshop, ECCV 2024. An extended abstract accepted for a poster on modelling neuronal responses to dynamic visual scenes.
 - **[HybridGCN for Protein Solubility Prediction with Adaptive Weighting of Multiple Features](https://doi.org/10.1186/s13321-023-00788-8)** — Journal of Cheminformatics, 2023. Combines learned protein representations with biophysical features for solubility prediction.

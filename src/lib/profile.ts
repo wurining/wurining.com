@@ -1,4 +1,4 @@
-export type ResearchTopic = 'Visual Neuroscience' | 'Protein Modelling' | 'Industrial Sensing';
+export type ResearchTopic = 'Motor Neural Decoding' | 'Visual Neuroscience' | 'Protein Modelling' | 'Industrial Sensing';
 
 export interface FeaturedResearch {
   id: string;
@@ -74,6 +74,16 @@ export const profile: Profile = {
     },
   ],
   otherResearch: [
+    {
+      id: 'hila',
+      title: 'HiLa',
+      paperTitle: 'Hierarchical Latent Factorization for Non-invasive Sequential Motor Decoding',
+      tags: ['Motor Neural Decoding'],
+      venue: 'ICLR',
+      year: 2027,
+      url: 'https://openreview.net/forum?id=whosb2J6SI',
+      summary: 'Decoding finger movements from non-invasive neural recordings across participants and movement sequences.',
+    },
     {
       id: 'brainbind',
       title: 'BrainBind',
